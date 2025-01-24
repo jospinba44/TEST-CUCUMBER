@@ -8,7 +8,7 @@
   "main": "index.js",
   "scripts": {
     "test": "npx cucumber-js",
-    "start": "nodemon index_server.js"
+    "start": "node init && nodemon index_server.js"
   },
   "devDependencies": {
     "@cucumber/cucumber": "^11.2.0"
